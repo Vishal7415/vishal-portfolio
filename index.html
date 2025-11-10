@@ -1,0 +1,207 @@
+<!DOCTYPE html>
+<html lang="en">
+<head>
+  <meta charset="utf-8" />
+  <meta name="viewport" content="width=device-width, initial-scale=1" />
+  <title>Vishal Gour — Portfolio</title>
+  <meta name="description" content="Portfolio of Vishal Gour — Professional developer portfolio with projects, skills, and experience." />
+  <meta property="og:title" content="Vishal Gour — Portfolio" />
+  <meta property="og:description" content="Professional portfolio showcasing projects, skills, and experience." />
+  <meta property="og:type" content="website" />
+  <meta property="og:image" content="assets/og-image.svg" />
+  <meta name="theme-color" content="#0f172a" />
+  <link rel="icon" href="assets/logo.svg" type="image/svg+xml" />
+  <link rel="preconnect" href="https://fonts.googleapis.com">
+  <link rel="preconnect" href="https://fonts.gstatic.com" crossorigin>
+  <link href="https://fonts.googleapis.com/css2?family=Inter:wght@400;500;600;700&display=swap" rel="stylesheet">
+  <link rel="stylesheet" href="styles.css" />
+</head>
+<body>
+  <header class="site-header container">
+    <a class="brand" href="#home">
+      <img src="assets/logo.svg" alt="VG" />
+      <span>Vishal Gour</span>
+    </a>
+    <nav class="nav">
+      <a href="#projects">Projects</a>
+      <a href="#skills">Skills</a>
+      <a href="#experience">Experience</a>
+      <a href="#about">About</a>
+      <a href="#contact">Contact</a>
+      <button id="themeToggle" aria-label="Toggle theme">🌙</button>
+    </nav>
+  </header>
+
+  <main>
+    <!-- Hero -->
+    <section id="home" class="hero container">
+      <div class="hero-content">
+        <h1>Hi, I'm <span class="accent">Vishal Gour</span></h1>
+        <p class="subtitle">AI & Data Science Engineer | Machine Learning, Automation, CNN models, and Full‑Stack Web Development</p>
+        <div class="cta">
+          <a class="btn primary" href="#projects">View Projects</a>
+          <a class="btn" href="assets/Vishal_Gour.pdf" target="_blank" rel="noopener">Download Resume</a>
+        </div>
+        <div class="socials">
+          <a href="https://github.com/Vishal7415" target="_blank" rel="noopener">GitHub</a>
+          <a href="https://www.linkedin.com/in/" target="_blank" rel="noopener">LinkedIn</a>
+          <a href="mailto:gourv6268@gmail.com">Email</a>
+        </div>
+      </div>
+      <div class="hero-visual" aria-hidden="true">
+        <div class="card-grid">
+          <div class="card"></div>
+          <div class="card"></div>
+          <div class="card"></div>
+          <div class="card"></div>
+          <div class="card"></div>
+          <div class="card"></div>
+        </div>
+      </div>
+    </section>
+
+    <!-- Projects -->
+    <section id="projects" class="section container">
+      <div class="section-header">
+        <h2>Featured Projects</h2>
+        <p>Real‑world projects that highlight impact, performance, and developer experience.</p>
+      </div>
+      <div class="grid projects">
+        <article class="project">
+          <div class="project-badge">Web • Automation</div>
+          <h3>Job Scraper Website</h3>
+          <p>Scraped LinkedIn, Naukri, and Indeed for domain/location‑based jobs with an automated filtering pipeline and dashboard display. Improved extraction speed via optimized selectors.</p>
+          <div class="meta">
+            <span>Python</span><span>Selenium</span><span>Django</span>
+          </div>
+          <div class="links">
+            <a href="#" target="_blank" rel="noopener">Live</a>
+            <a href="#" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project-badge">ML • CV</div>
+          <h3>Brain Tumor Detection</h3>
+          <p>Built a CNN classifier for tumor vs non‑tumor MRI images with preprocessing and augmentation; achieved ~85% accuracy and added an evaluation pipeline.</p>
+          <div class="meta">
+            <span>CNN</span><span>Python</span><span>MRI Dataset</span>
+          </div>
+          <div class="links">
+            <a href="#" target="_blank" rel="noopener">Report</a>
+            <a href="#" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+        <article class="project">
+          <div class="project-badge">Backend • Web</div>
+          <h3>Student Management System</h3>
+          <p>Authentication‑based CRUD portal with dashboards and REST APIs. Managed 1,000+ student records with MySQL efficiently.</p>
+          <div class="meta">
+            <span>Django</span><span>REST APIs</span><span>MySQL</span>
+          </div>
+          <div class="links">
+            <a href="#" target="_blank" rel="noopener">Demo</a>
+            <a href="#" target="_blank" rel="noopener">Code</a>
+          </div>
+        </article>
+      </div>
+    </section>
+
+    <!-- Skills -->
+    <section id="skills" class="section container">
+      <div class="section-header">
+        <h2>Skills</h2>
+        <p>Core technologies and tools I use to deliver value.</p>
+      </div>
+      <div class="grid skills">
+        <div class="skill"><h4>Languages</h4><p>Python, SQL, JavaScript</p></div>
+        <div class="skill"><h4>Machine Learning</h4><p>CNN, NLP, Model Evaluation</p></div>
+        <div class="skill"><h4>Data Processing</h4><p>Pandas, NumPy, Matplotlib</p></div>
+        <div class="skill"><h4>Web Development</h4><p>Django, Flask, REST APIs</p></div>
+        <div class="skill"><h4>Automation</h4><p>Selenium, Web Scraping</p></div>
+        <div class="skill"><h4>Databases</h4><p>MySQL, SQLite</p></div>
+        <div class="skill"><h4>Business Tools</h4><p>Power BI, Excel, Tableau (Basics)</p></div>
+        <div class="skill"><h4>Developer Tools</h4><p>Git, GitHub, VS Code, Jupyter</p></div>
+      </div>
+    </section>
+
+    <!-- Education & Activities -->
+    <section id="experience" class="section container">
+      <div class="section-header">
+        <h2>Education & Activities</h2>
+        <p>Academic background, certifications, and leadership roles.</p>
+      </div>
+      <div class="timeline">
+        <div class="role">
+          <div class="role-head">
+            <h3>B.Tech in AI & Data Science</h3>
+            <span class="muted">SISTec, Bhopal (RGPV University) • Expected 2026</span>
+          </div>
+          <ul>
+            <li>Focused on machine learning, data processing, and software engineering.</li>
+          </ul>
+        </div>
+        <div class="role">
+          <div class="role-head">
+            <h3>Leadership & Activities</h3>
+            <span class="muted">Campus Engagement</span>
+          </div>
+          <ul>
+            <li>Digital & IT Lead – Student Activity Council (SAC)</li>
+            <li>Team Lead – Smart India Hackathon (SIH)</li>
+            <li>Event Coordinator – Technical Fest</li>
+          </ul>
+        </div>
+        <div class="role">
+          <div class="role-head">
+            <h3>Certifications</h3>
+            <span class="muted">Selected</span>
+          </div>
+          <ul>
+            <li>Automated Machine Learning – Udemy</li>
+            <li>Python Advanced – LearnTube</li>
+            <li>Front‑End Web Development – AWS Community Builder</li>
+          </ul>
+        </div>
+      </div>
+    </section>
+
+    <!-- About -->
+    <section id="about" class="section container">
+      <div class="section-header">
+        <h2>About</h2>
+        <p>Brief background and what drives your work as an engineer.</p>
+      </div>
+      <div class="about">
+        <p>AI & Data Science Engineer skilled in machine learning, automation, CNN‑based models, and full‑stack web development. Experienced in building efficient ML pipelines, web scraping systems, and scalable backend applications.</p>
+      </div>
+    </section>
+
+    <!-- Contact -->
+    <section id="contact" class="section container">
+      <div class="section-header">
+        <h2>Contact</h2>
+        <p>Open to roles and collaborations. Reach out and I’ll get back soon.</p>
+        <p class="muted">Phone: +91 74150 62583 • Email: <a href="mailto:gourv6268@gmail.com">gourv6268@gmail.com</a></p>
+      </div>
+      <form class="contact-form" action="https://formspree.io/f/your-id" method="POST">
+        <div class="grid two">
+          <input name="name" type="text" placeholder="Your name" required />
+          <input name="email" type="email" placeholder="Your email" required />
+        </div>
+        <textarea name="message" rows="5" placeholder="Your message" required></textarea>
+        <button class="btn primary" type="submit">Send Message</button>
+      </form>
+    </section>
+  </main>
+
+  <footer class="site-footer container">
+    <span>© <span id="year"></span> Vishal Gour</span>
+    <div class="footer-links">
+      <a href="#">Privacy</a>
+      <a href="#">Terms</a>
+    </div>
+  </footer>
+
+  <script src="script.js"></script>
+</body>
+</html>
